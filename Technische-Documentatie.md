@@ -1,5 +1,3 @@
-# Technische Documentatie
-
 ![mediahuistecgni](https://github.com/user-attachments/assets/f65ce5cc-6d87-4462-b6d9-88a3718bf6f6)
 
 In ons project hebben we diverse complexe features en componenten ontwikkeld. Hieronder vind je meer informatie over de belangrijkste componenten.
