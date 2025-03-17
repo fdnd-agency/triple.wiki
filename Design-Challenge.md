@@ -18,7 +18,7 @@ Triple is verantwoordelijk voor het ontwikkelen en onderhouden van de web apps e
 
 Stel je voor: een wereld zonder radiogids. Je zou nooit meer weten wanneer je favoriete DJ aan het draaien is of wat er die avond op de radio staat. Gelukkig hebben we de radiogids, een digitale gids die ons vertelt wat er allemaal te beluisteren valt.
 
-![Design Fimga](/files//design.png)
+![Design Fimga](/files/design.png)
 
 ### De uitdaging
 
