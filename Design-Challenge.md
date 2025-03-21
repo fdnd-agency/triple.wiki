@@ -57,7 +57,7 @@ Jij en je team zijn de ontwikkelaars van RadioGuide, een gloednieuwe radiogids-a
 | :--------------- | :--------------- | :--------------- |
 | Dylan	| [repository](...)	| [live site](...) 
 | Clarice	| [repository](...)	| [live site](...) 
-| Collin	| [repository](...)	| [live site](...) 
+| Colin	| [repository](...)	| [live site](...) 
 | Kyan	| [repository](...)	| [live site](...) 
 | Kate	| [repository](...)	| [live site](...) 
 | Arman	| [repository](...)	| [live site](...) 
